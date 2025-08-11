@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obbligo o Verità</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <div class="olympic-rings">
+                    <div class="ring ring-1"></div>
+                    <div class="ring ring-2"></div>
+                    <div class="ring ring-3"></div>
+                    <div class="ring ring-4"></div>
+                    <div class="ring ring-5"></div>
+                </div>
+            </div>
+            <h1>⚡ OLIMPIADI GOLIARDICHE ⚡</h1>
+            <h2>🏛️ Obbligo o Verità degli Dèi 🏛️</h2>
+            <p>✨ Estrai 2 obblighi, 2 verità e 1 sfida olimpica! ✨</p>
+        </header>
+
+        <main>
+            <div id="welcome-screen" class="screen active">
+                <div class="welcome-content">
+                    <h2>🏛️ Benvenuto nell'Olimpo!</h2>
+                    <div class="rules-section">
+                        <h3>📜 Decreti degli Dèi:</h3>
+                        <ul>
+                            <li>⚔️ Riceverai <strong>2 sfide di Ares</strong>, <strong>2 saggezze di Atena</strong> e <strong>1 volere di Zeus</strong></li>
+                            <li>🏆 Devi completare <strong>almeno 2 prove divine</strong> per ottenere la benedizione</li>
+                            <li>📹 Invia il <strong>sigillo video</strong> via Telegram delle 2 prove completate</li>
+                            <li>⚡ <strong>DECRETO DIVINO:</strong> Gli dèi concedono <strong>una sola prova</strong> per mortale!</li>
+                        </ul>
+                    </div>
+                    <button id="start-btn" class="btn-primary">⚡ Invocare gli Dèi ⚡</button>
+                </div>
+            </div>
+
+            <div id="game-screen" class="screen">
+                <div class="penalties-container">
+                    <h2>🏛️ Le Prove Divine 🏛️</h2>
+                    <div id="penalties-list"></div>
+                    <div class="completion-section">
+                        <div class="completion-status">
+                            <p><strong>Prove Divine Completate:</strong> <span id="completed-count">0</span>/5</p>
+                            <p class="min-required">🏆 Minimo 2 prove per la benedizione divina</p>
+                        </div>
+                        <button id="finish-btn" class="btn-finish" disabled>
+                            📹 Completa Gioco (Invia Video su Telegram)
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="blocked-screen" class="screen">
+                <div class="blocked-content">
+                    <div class="olympic-temple">
+                        <div class="temple-pillars">
+                            <div class="pillar">🏛️</div>
+                            <div class="pillar">🏛️</div>
+                            <div class="pillar">🏛️</div>
+                        </div>
+                    </div>
+                    <h2>⚡ TEMPIO CHIUSO ⚡</h2>
+                    <div class="divine-seal">🏆</div>
+                    <p><strong>Le prove divine sono già state completate!</strong></p>
+                    <p>🏛️ <em>Il tuo nome è già scritto negli annali dell'Olimpo</em> 🏛️</p>
+                    <p>✨ Grazie per aver onorato gli dèi! ✨</p>
+                    <div class="final-blessing">
+                        <p>🌟 Che la benedizione degli dèi ti accompagni sempre! 🌟</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
